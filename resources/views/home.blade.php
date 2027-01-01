@@ -1,21 +1,17 @@
-{{-- @dd($nome, $habits) --}}
+<!DOCTYPE html>
+<html lang="pt-br">
 
-<div>
-    <!-- Smile, breathe, and go slowly. - Thich Nhat Hanh -->
-    <p>Olá, {{ $name }}</p>
-    <p>Seus hábitos são:</p>
-    <ul>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ config('app.name') }}</title>
+    @vite('resources/css/app.css')
+</head>
 
-        @foreach ($habits as $habit)
-            <li>{{ $habit }}</li>
-        @endforeach
+<body>
+    <h1 class="text-3xl font-bold underline text-green-500">
+        Hello world José!
+    </h1>
+</body>
 
-    </ul>
-</div>
-@auth
-    <strong>Você está logado</strong>
-@endauth
-
-@guest
-    <strong>Você não está logado</strong>
-@endguest
+</html>
