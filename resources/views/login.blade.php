@@ -1,7 +1,7 @@
 <x-layout>
     <main class="py-10">
 
-        <section class="max-w-150 mx-auto mt-4 border-2 bg-white p-10">
+        <section class="max-w-150 mx-auto mt-4 border-2 bg-white p-10 pb-4">
             <h1 class="mb-4 text-3xl font-bold">
                 Faça login
             </h1>
@@ -45,6 +45,11 @@
 
                 <button type="submit" class="border-2 bg-white p-2">Entrar</button>
             </form>
+
+            <p class="mt-3 text-center">
+                Ainda não tem uma conta?
+                <a href="{{ route('site.register') }}" class="underline transition hover:opacity-50">Registre-se</a>
+            </p>
 
         </section>
     </main>

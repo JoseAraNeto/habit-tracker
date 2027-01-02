@@ -17,6 +17,7 @@ class LoginController extends Controller
 
     public function authenticate(LoginRequest $request)
     {
+        #dd(request()->all());
         #dd($request->all());
         $credentials = $request->only('email', 'password');
 
@@ -28,6 +29,7 @@ class LoginController extends Controller
 
         return back()->withErrors([
             'email' => 'Credenciais inválidas',
+            'password' => 'Credenciais inválidas'
         ]);
     }
 
